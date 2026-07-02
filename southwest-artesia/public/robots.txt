@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southwest1523.com/sitemap.xml
