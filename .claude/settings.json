@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVrd3F4bGpjcXpuYnlrdXd2d3h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQyMjUwODgsImV4cCI6MjA5OTgwMTA4OH0.JUCaDFbmAw2KZE8_joSu9-Tvo5ipvim3f4nnSaeJSCc' -H 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVrd3F4bGpjcXpuYnlrdXd2d3h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQyMjUwODgsImV4cCI6MjA5OTgwMTA4OH0.JUCaDFbmAw2KZE8_joSu9-Tvo5ipvim3f4nnSaeJSCc' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Test Lead \\(verification\\)\",\"phone\":\"555-1234\",\"location\":\"Artesia\",\"message\":\"lint/build verification insert\"}' -w '\\\\nHTTP_STATUS:%{http_code}\\\\n')",
+      "mcp__claude_ai_Supabase__execute_sql",
+      "Bash(curl -s -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Content-Type: application/json' -H 'Prefer: return=minimal' -d '{\"name\":\"Test Lead \\(verification, minimal\\)\",\"phone\":\"555-1234\",\"location\":\"Artesia\",\"message\":\"lint/build verification insert - return minimal\"}' -w '\\\\nHTTP_STATUS:%{http_code}\\\\n')",
+      "Bash(curl -s https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads?select=* -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -w '\\\\nHTTP_STATUS:%{http_code}\\\\n')"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\deadk\\OneDrive\\Documents\\GitHub\\southwest X\\southwest-artesia\\src\\lib",
+      "C:\\Users\\deadk\\OneDrive\\Documents\\GitHub\\southwest X\\southwest-artesia\\src"
+    ]
+  }
+}

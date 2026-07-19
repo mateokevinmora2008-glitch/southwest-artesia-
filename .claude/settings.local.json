@@ -3,7 +3,33 @@
     "allow": [
       "Bash(npm run *)",
       "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173/)",
-      "Bash(npx playwright *)"
+      "Bash(npx playwright *)",
+      "Bash(mv .env.local .env.local.bak)",
+      "Bash(mv .env.local.bak .env.local)",
+      "Bash(node \"C:\\\\Users\\\\deadk\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-deadk-OneDrive-Documents-GitHub-southwest-x\\\\53d12092-5ba6-441c-bfc0-42b8577cc0bc\\\\scratchpad\\\\qa1.js\")",
+      "Bash(curl -s -o /tmp_out1.json -w 'HTTP %{http_code}\\\\n' https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads?select=* -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD')",
+      "Bash(cat /tmp_out1.json)",
+      "Bash(curl -s -o /tmp_out2.json -w 'HTTP %{http_code}\\\\n' -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Bad Email Test\",\"email\":\"not-an-email\",\"location\":\"Artesia\"}')",
+      "Bash(cat /tmp_out2.json)",
+      "Bash(curl -s -o /tmp_out3.json -w 'HTTP %{http_code}\\\\n' -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Bad Location Test\",\"location\":\"Roswell\"}')",
+      "Bash(curl -s -o C:/Users/deadk/AppData/Local/Temp/claude/c--Users-deadk-OneDrive-Documents-GitHub-southwest-x/53d12092-5ba6-441c-bfc0-42b8577cc0bc/scratchpad/f2.json -w 'HTTP %{http_code}\\\\n' -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Curl Control Test 2\",\"phone\":\"575-555-0100\",\"location\":\"Carlsbad\"}')",
+      "Bash(curl -s -o C:/Users/deadk/AppData/Local/Temp/claude/c--Users-deadk-OneDrive-Documents-GitHub-southwest-x/53d12092-5ba6-441c-bfc0-42b8577cc0bc/scratchpad/f3.json -w 'HTTP %{http_code}\\\\n' -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Curl Control Test 3\",\"phone\":\"575-555-0100\",\"location\":\"Carlsbad\"}')",
+      "Read(//c/Users/deadk/AppData/Local/Temp/claude/c--Users-deadk-OneDrive-Documents-GitHub-southwest-x/53d12092-5ba6-441c-bfc0-42b8577cc0bc/**)",
+      "Bash(ls -la /tmp_out1.json)",
+      "Bash(curl -s -o C:/Users/deadk/AppData/Local/Temp/claude/c--Users-deadk-OneDrive-Documents-GitHub-southwest-x/53d12092-5ba6-441c-bfc0-42b8577cc0bc/scratchpad/a.json -w 'HTTP %{http_code}\\\\n' https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads?select=* -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD')",
+      "Bash(curl -s -o C:/Users/deadk/AppData/Local/Temp/claude/c--Users-deadk-OneDrive-Documents-GitHub-southwest-x/53d12092-5ba6-441c-bfc0-42b8577cc0bc/scratchpad/f4.json -w 'HTTP %{http_code}\\\\n' -X POST https://ukwqxljcqznbykuwvwxv.supabase.co/rest/v1/leads -H 'apikey: sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Authorization: Bearer sb_publishable_asgpFaYMrq90CuQwpW7CCw_Q03DMoXD' -H 'Origin: http://localhost:5173' -H 'Content-Type: application/json' -H 'Prefer: return=representation' -d '{\"name\":\"Curl Origin Test\",\"phone\":\"575-555-0100\",\"location\":\"Carlsbad\"}')",
+      "Bash(cp 'C:\\\\Users\\\\deadk\\\\OneDrive\\\\Documents\\\\GitHub\\\\southwest X\\\\southwest-artesia/.env.local' 'C:\\\\Users\\\\deadk\\\\OneDrive\\\\Documents\\\\GitHub\\\\southwest X\\\\southwest-artesia/.env.local.qa-backup')",
+      "Bash(mv 'C:\\\\Users\\\\deadk\\\\OneDrive\\\\Documents\\\\GitHub\\\\southwest X\\\\southwest-artesia/.env.local' 'C:\\\\Users\\\\deadk\\\\OneDrive\\\\Documents\\\\GitHub\\\\southwest X\\\\southwest-artesia/.env.local.disabled')",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 27048 //F)",
+      "Bash(taskkill //PID 12480 //F)",
+      "Bash(mv __TRACKED_VAR__/.env.local.disabled __TRACKED_VAR__/.env.local)",
+      "Bash(rm __TRACKED_VAR__/.env.local.qa-backup)",
+      "Bash(taskkill //PID 28072 //F)",
+      "mcp__claude_ai_Supabase__execute_sql",
+      "Bash(node -e ' *)",
+      "Bash(gh auth *)",
+      "PowerShell(gh auth status 2>&1; Write-Output \"---\"; \\(Get-Command gh -ErrorAction SilentlyContinue\\).Source)"
     ]
   }
 }
