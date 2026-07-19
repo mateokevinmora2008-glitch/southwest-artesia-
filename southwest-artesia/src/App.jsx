@@ -1,21 +1,24 @@
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Services from './components/Services'
-import About from './components/About'
-import Contact from './components/Contact'
-import Footer from './components/Footer'
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+import AdminLogin from './pages/AdminLogin'
+import AdminLeads from './pages/AdminLeads'
+import ProtectedRoute from './components/ProtectedRoute'
 
 export default function App() {
   return (
-    <div className="min-h-screen font-sans">
-      <Navbar />
-      <main>
-        <Hero />
-        <Services />
-        <About />
-        <Contact />
-      </main>
-      <Footer />
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/admin" element={<AdminLogin />} />
+      <Route
+        path="/admin/leads"
+        element={
+          <ProtectedRoute>
+            <AdminLeads />
+          </ProtectedRoute>
+        }
+      />
+      {/* Preserve pre-router behavior: any unrecognized path serves the homepage. */}
+      <Route path="*" element={<Home />} />
+    </Routes>
   )
 }

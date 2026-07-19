@@ -1,4 +1,5 @@
 import { PHONE, PHONE_HREF, EMAIL, EMAIL_HREF, ADDRESS, SECOND_LOCATION, HOURS } from '../config/business'
+import LeadForm from './LeadForm'
 
 export default function Contact() {
   return (
@@ -83,8 +84,11 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Right: hours + map */}
+          {/* Right: form + hours + map */}
           <div className="space-y-6">
+
+            {/* Lead capture form */}
+            <LeadForm />
 
             {/* Business hours */}
             <div className="bg-gray-50 border border-gray-100 rounded-2xl p-8">
